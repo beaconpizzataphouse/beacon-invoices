@@ -1,6 +1,61 @@
 {
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "invoices": [
+  {
+   "d": "2026-11-28",
+   "v": "Sysco",
+   "n": "321536583",
+   "t": 500.03,
+   "s": "Photo",
+   "it": 500.03,
+   "tx": 0.0,
+   "dl": 0.0,
+   "cr": 0.0,
+   "lines": [
+    {
+     "item": "Pizza Cheese",
+     "qty": "4 x Case/6/5LB",
+     "price": 70.51,
+     "total": 282.04,
+     "k": "Cheese, Mozzarella Provolone Shredded"
+    },
+    {
+     "item": "Milk, Whole",
+     "qty": "1 x CS",
+     "price": 13.95,
+     "total": 13.95,
+     "k": "Milk, Whole"
+    },
+    {
+     "item": "Bacon, Crumbled",
+     "qty": "1 x Case/2/5LB",
+     "price": 63.55,
+     "total": 63.55,
+     "k": "Bacon, Topping"
+    },
+    {
+     "item": "Chicken Wings, Tyson",
+     "qty": "1 x Case/2/5LB",
+     "price": 43.55,
+     "total": 43.55,
+     "k": "Chicken Wings, Tyson"
+    },
+    {
+     "item": "Alfredo Sauce",
+     "qty": "1 x Case/4/5LB",
+     "price": 69.95,
+     "total": 69.95,
+     "k": "Sauce, Alfredo"
+    },
+    {
+     "item": "Mushrooms",
+     "qty": "1 x Case/1/10LB",
+     "price": 26.99,
+     "total": 26.99,
+     "k": "Mushrooms, Sliced"
+    }
+   ]
+  },
   {
    "d": "2026-11-27",
    "v": "Sysco",
