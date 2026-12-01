@@ -1,6 +1,103 @@
 {
- "generated": "2026-11-28",
+ "generated": "2026-12-01",
  "invoices": [
+  {
+   "d": "2026-12-01",
+   "v": "Sysco",
+   "n": "321539554",
+   "t": 1245.06,
+   "s": "Photo",
+   "it": 1235.06,
+   "tx": 0.0,
+   "dl": 10.0,
+   "cr": 0.0,
+   "lines": [
+    {
+     "item": "Pizza Cheese",
+     "qty": "10 x Case/6/5LB",
+     "price": 67.98,
+     "total": 679.8,
+     "k": "Cheese, Mozzarella Provolone Shredded"
+    },
+    {
+     "item": "Bacon, Crumbled",
+     "qty": "1 x Case/2/5LB",
+     "price": 63.55,
+     "total": 63.55,
+     "k": "Bacon, Topping"
+    },
+    {
+     "item": "Chicken Wings, Tyson",
+     "qty": "2 x Case/2/5LB",
+     "price": 41.99,
+     "total": 83.98,
+     "k": "Chicken Wings, Tyson"
+    },
+    {
+     "item": "Alfredo Sauce",
+     "qty": "1 x Case/4/5LB",
+     "price": 69.95,
+     "total": 69.95,
+     "k": "Sauce, Alfredo"
+    },
+    {
+     "item": "Flour",
+     "qty": "2 x Case/1/25LB",
+     "price": 11.55,
+     "total": 23.1,
+     "k": "Flour, High Gluten"
+    },
+    {
+     "item": "Pasta Sauce",
+     "qty": "1 x Case/6/#10",
+     "price": 50.49,
+     "total": 50.49,
+     "k": "Sauce, Pasta"
+    },
+    {
+     "item": "Pizza Box, 12\"",
+     "qty": "2 x Case",
+     "price": 25.5,
+     "total": 51.0,
+     "k": "Box Pizza 12 K/K B-Flt 1-7/8"
+    },
+    {
+     "item": "Pizza Box, 16\"",
+     "qty": "2 x Case",
+     "price": 36.16,
+     "total": 72.32,
+     "k": "Box Pizza 16 K/K B-Flt Syaz2bk"
+    },
+    {
+     "item": "Pizza Box, 18\"",
+     "qty": "2 x Case",
+     "price": 44.77,
+     "total": 89.54,
+     "k": "Box Pizza 18 K/k 1 7/8 B-flt"
+    },
+    {
+     "item": "Celery",
+     "qty": "1 x 6 CT",
+     "price": 14.79,
+     "total": 14.79,
+     "k": "Celery, Fresh"
+    },
+    {
+     "item": "Mushrooms",
+     "qty": "1 x Case/1/10LB",
+     "price": 26.99,
+     "total": 26.99,
+     "k": "Mushrooms, Sliced"
+    },
+    {
+     "item": "Green Onions",
+     "qty": "1 x Pack/2LB",
+     "price": 9.55,
+     "total": 9.55,
+     "k": "Onions, Green"
+    }
+   ]
+  },
   {
    "d": "2026-11-28",
    "v": "Sysco",
