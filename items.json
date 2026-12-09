@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01",
+ "generated": "2026-12-08",
  "items": [
   {
    "name": "Alfredo Sauce",
@@ -1784,8 +1784,8 @@
    "code": "2071751",
    "unit": "Lb",
    "cat": "Produce",
-   "lp": 3.53,
-   "lm": "2026-11-20",
+   "lp": 2.12,
+   "lm": "2026-12-08",
    "h": [
     {
      "m": "Nov 25",
@@ -1960,6 +1960,17 @@
      "ds": [
       "2026-11-10",
       "2026-11-20"
+     ]
+    },
+    {
+     "m": "Dec 26",
+     "p": 2.12,
+     "q": 2.66,
+     "a": 5.64,
+     "fd": "2026-12-08",
+     "ld": "2026-12-08",
+     "ds": [
+      "2026-12-08"
      ]
     }
    ],
@@ -11148,6 +11159,29 @@
    "k": "Angry Orchard Crisp Apple 12oz Bottle"
   },
   {
+   "name": "Bagels",
+   "v": "WinCo Foods",
+   "code": "2624",
+   "unit": "Each",
+   "cat": "Bread",
+   "lp": 0.78,
+   "lm": "2026-12-08",
+   "h": [
+    {
+     "m": "Dec 26",
+     "p": 0.78,
+     "q": 2.0,
+     "a": 1.56,
+     "fd": "2026-12-08",
+     "ld": "2026-12-08",
+     "ds": [
+      "2026-12-08"
+     ]
+    }
+   ],
+   "k": "Bagels"
+  },
+  {
    "name": "BF GRN GOODNESS JCE",
    "v": "Super1 Foods",
    "code": "7146424040",
@@ -12830,7 +12864,7 @@
    "unit": "Each",
    "cat": "Bread",
    "lp": 0.51,
-   "lm": "2026-08-21",
+   "lm": "2026-12-08",
    "h": [
     {
      "m": "Aug 26",
@@ -14046,7 +14080,7 @@
    "unit": "Lb",
    "cat": "Seafood",
    "lp": 10.55,
-   "lm": "2026-08-21",
+   "lm": "2026-12-08",
    "h": [
     {
      "m": "Aug 26",
@@ -16891,6 +16925,29 @@
     }
    ],
    "k": "House Wine Chardonnay"
+  },
+  {
+   "name": "Ice Cream, Thrifty",
+   "v": "WinCo Foods",
+   "code": "1182258321",
+   "unit": "Each",
+   "cat": "Dairy",
+   "lp": 3.98,
+   "lm": "2026-12-08",
+   "h": [
+    {
+     "m": "Dec 26",
+     "p": 3.98,
+     "q": 1.0,
+     "a": 3.98,
+     "fd": "2026-12-08",
+     "ld": "2026-12-08",
+     "ds": [
+      "2026-12-08"
+     ]
+    }
+   ],
+   "k": "Ice Cream, Thrifty"
   },
   {
    "name": "Ice Melt Purple Heat",
@@ -23325,7 +23382,7 @@
    "unit": "Lb",
    "cat": "Produce",
    "lp": 3.39,
-   "lm": "2026-05-05",
+   "lm": "2026-12-08",
    "h": [
     {
      "m": "May 26",
@@ -23363,6 +23420,29 @@
     }
    ],
    "k": "Tomatoes, Chopped Can"
+  },
+  {
+   "name": "Tomatoes, On the Vine",
+   "v": "WinCo Foods",
+   "code": "4664",
+   "unit": "Lb",
+   "cat": "Produce",
+   "lp": 2.28,
+   "lm": "2026-12-08",
+   "h": [
+    {
+     "m": "Dec 26",
+     "p": 2.28,
+     "q": 19.99,
+     "a": 45.58,
+     "fd": "2026-12-08",
+     "ld": "2026-12-08",
+     "ds": [
+      "2026-12-08"
+     ]
+    }
+   ],
+   "k": "Tomatoes, On the Vine"
   },
   {
    "name": "Topo Chico Hard Seltzer Variety 12oz Can",

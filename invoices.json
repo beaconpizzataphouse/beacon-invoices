@@ -1,6 +1,67 @@
 {
- "generated": "2026-12-01",
+ "generated": "2026-12-08",
  "invoices": [
+  {
+   "d": "2026-12-08",
+   "v": "WinCo Foods",
+   "n": "101-278681-7649",
+   "t": 74.31,
+   "s": "Photo",
+   "it": 70.1,
+   "tx": 4.21,
+   "cr": 0.0,
+   "lines": [
+    {
+     "item": "Broccoli, Crowns",
+     "qty": "2.66 x LB",
+     "price": 2.12,
+     "total": 5.64,
+     "k": "Broccoli, Florets"
+    },
+    {
+     "item": "Tomatoes, On the Vine",
+     "qty": "19.99 x LB",
+     "price": 2.28,
+     "total": 45.58,
+     "k": "Tomatoes, On the Vine"
+    },
+    {
+     "item": "Ice Cream, Thrifty",
+     "qty": "1 x EA",
+     "price": 3.98,
+     "total": 3.98,
+     "k": "Ice Cream, Thrifty"
+    },
+    {
+     "item": "Cod, Prime Skinless",
+     "qty": "1 x EA",
+     "price": 5.98,
+     "total": 5.98,
+     "k": "Cod, Frozen"
+    },
+    {
+     "item": "Bread, Hamburger Bun (Franz)",
+     "qty": "1 x EA",
+     "price": 4.38,
+     "total": 4.38,
+     "k": "Bread, Hamburger Bun"
+    },
+    {
+     "item": "Bagels",
+     "qty": "2 x EA",
+     "price": 0.78,
+     "total": 1.56,
+     "k": "Bagels"
+    },
+    {
+     "item": "Tofu, H/Foods",
+     "qty": "1 x EA",
+     "price": 2.98,
+     "total": 2.98,
+     "k": "Tofu, Firm"
+    }
+   ]
+  },
   {
    "d": "2026-12-01",
    "v": "Sysco",
