@@ -1,6 +1,47 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "invoices": [
+  {
+   "d": "2026-12-11",
+   "v": "Hayden Beverage",
+   "n": "13688844",
+   "t": 218.94,
+   "s": "Photo",
+   "it": 218.94,
+   "tx": 0,
+   "dl": 0,
+   "cr": 0,
+   "lines": [
+    {
+     "item": "Mother Earth Nitro Cali Creamin Keg(1/2BBL)",
+     "qty": "1 x Keg",
+     "price": 165.0,
+     "total": 165.0,
+     "k": "Mother Earth Nitro Cali Creamin Keg(1/2BBL)"
+    },
+    {
+     "item": "44 North Huckleberry Lemonade Vodka",
+     "qty": "1 x Bottle",
+     "price": 83.94,
+     "total": 83.94,
+     "k": "44 North Huckleberry Lemonade Vodka"
+    },
+    {
+     "item": "Keg Deposit - At Purchase $30",
+     "qty": "1 x Each",
+     "price": 30.0,
+     "total": 30.0,
+     "k": "Keg Deposit - At Purchase $30"
+    },
+    {
+     "item": "Keg Deposit - At Return $30",
+     "qty": "-2 x Each",
+     "price": 30.0,
+     "total": -60.0,
+     "k": "Keg Deposit - At Return $30"
+    }
+   ]
+  },
   {
    "d": "2026-12-10",
    "v": "Insight Distributing, Inc.",
