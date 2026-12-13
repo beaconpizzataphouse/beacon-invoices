@@ -1,6 +1,39 @@
 {
- "generated": "2026-12-11",
+ "generated": "2026-12-13",
  "invoices": [
+  {
+   "d": "2026-12-12",
+   "v": "Super 1 Foods",
+   "n": "001-078727",
+   "t": 27.5,
+   "s": "Photo",
+   "it": 25.94,
+   "tx": 1.56,
+   "cr": 0,
+   "lines": [
+    {
+     "item": "Cottage Cheese",
+     "qty": "1 x EA",
+     "price": 11.98,
+     "total": 11.98,
+     "k": "Cheese, Cottage"
+    },
+    {
+     "item": "Sliced Turkey Breast",
+     "qty": "1 x EA",
+     "price": 6.98,
+     "total": 6.98,
+     "k": "Turkey, Breast"
+    },
+    {
+     "item": "Sliced Turkey Breast",
+     "qty": "1 x EA",
+     "price": 6.98,
+     "total": 6.98,
+     "k": "Turkey, Breast"
+    }
+   ]
+  },
   {
    "d": "2026-12-11",
    "v": "Hayden Beverage",
