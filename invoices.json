@@ -1,6 +1,95 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-15",
  "invoices": [
+  {
+   "d": "2026-12-14",
+   "v": "CHEF'STORE",
+   "n": "7578-757803-1797276648375",
+   "t": 300.73,
+   "s": "Photo",
+   "it": 300.73,
+   "tx": 0,
+   "cr": 0,
+   "lines": [
+    {
+     "item": "Mayonnaise",
+     "qty": "1 x CS",
+     "price": 43.99,
+     "total": 43.99,
+     "k": "Mayonnaise"
+    },
+    {
+     "item": "Pasta, Spaghetti",
+     "qty": "1 x CS",
+     "price": 26.19,
+     "total": 26.19,
+     "k": "Pasta, Spaghetti"
+    },
+    {
+     "item": "Milk, Whole",
+     "qty": "1 x CS",
+     "price": 8.19,
+     "total": 8.19,
+     "k": "Milk, Whole"
+    },
+    {
+     "item": "Pineapple, Tidbits",
+     "qty": "2 x CS",
+     "price": 53.99,
+     "total": 107.98,
+     "k": "Pineapple, Tidbits"
+    },
+    {
+     "item": "Half & Half",
+     "qty": "1 x EA",
+     "price": 4.69,
+     "total": 4.69,
+     "k": "Half & Half"
+    },
+    {
+     "item": "Sour Cream",
+     "qty": "1 x EA",
+     "price": 8.49,
+     "total": 8.49,
+     "k": "Sour Cream"
+    },
+    {
+     "item": "Yellow Mustard",
+     "qty": "1 x EA",
+     "price": 6.09,
+     "total": 6.09,
+     "k": "Mustard, Yellow GAL"
+    },
+    {
+     "item": "Rice, White Medium Grain",
+     "qty": "1 x CS",
+     "price": 32.29,
+     "total": 32.29,
+     "k": "Rice, White Medium Grain"
+    },
+    {
+     "item": "Horseradish",
+     "qty": "1 x EA",
+     "price": 19.69,
+     "total": 19.69,
+     "k": "Horseradish, Prepared"
+    },
+    {
+     "item": "Pork, Belly Unsalted",
+     "qty": "9.68 x LB",
+     "price": 2.39,
+     "total": 23.14,
+     "k": "Pork, Belly Unsalted"
+    },
+    {
+     "item": "Feta",
+     "qty": "1 x EA",
+     "price": 19.99,
+     "total": 19.99,
+     "k": "Cheese, Feta Crumbles"
+    }
+   ]
+  },
   {
    "d": "2026-12-12",
    "v": "Super 1 Foods",

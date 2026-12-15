@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-15",
  "items": [
   {
    "name": "Alfredo Sauce",
@@ -3320,7 +3320,7 @@
    "unit": "Lb",
    "cat": "Dairy",
    "lp": 4.7,
-   "lm": "2026-09-01",
+   "lm": "2026-12-14",
    "h": [
     {
      "m": "Nov 25",
@@ -4804,7 +4804,7 @@
    "unit": "Gallon",
    "cat": "",
    "lp": 22.99,
-   "lm": "2026-05-19",
+   "lm": "2026-12-14",
    "h": [
     {
      "m": "May 26",
@@ -5264,7 +5264,7 @@
    "unit": "Gallon",
    "cat": "Grocery and Dry Goods",
    "lp": 22.99,
-   "lm": "2026-11-17",
+   "lm": "2026-12-14",
    "h": [
     {
      "m": "Nov 25",
@@ -7077,7 +7077,7 @@
    "unit": "Can",
    "cat": "Grocery and Dry Goods",
    "lp": 12.6,
-   "lm": "2026-12-07",
+   "lm": "2026-12-14",
    "h": [
     {
      "m": "Nov 25",
@@ -9700,7 +9700,7 @@
    "unit": "Lb",
    "cat": "Dairy",
    "lp": 2.22,
-   "lm": "2026-11-17",
+   "lm": "2026-12-14",
    "h": [
     {
      "m": "Dec 25",
@@ -9757,7 +9757,7 @@
    "unit": "Lb",
    "cat": "Grocery and Dry Goods",
    "lp": 2.12,
-   "lm": "2026-11-23",
+   "lm": "2026-12-14",
    "h": [
     {
      "m": "Nov 25",
@@ -10892,7 +10892,7 @@
    "unit": "Gallon",
    "cat": "Grocery and Dry Goods",
    "lp": 12.15,
-   "lm": "2026-02-24",
+   "lm": "2026-12-14",
    "h": [
     {
      "m": "Feb 26",
@@ -17021,7 +17021,7 @@
    "unit": "Quart",
    "cat": "Dairy",
    "lp": 2.45,
-   "lm": "2025-05-24",
+   "lm": "2026-12-14",
    "h": [],
    "k": "Half & Half"
   },
@@ -19909,7 +19909,7 @@
    "unit": "Case",
    "cat": "Dairy",
    "lp": 13.95,
-   "lm": "2026-11-28",
+   "lm": "2026-12-14",
    "h": [
     {
      "m": "Nov 26",
@@ -21805,6 +21805,29 @@
    "k": "Pizza Crust, Cauliflower"
   },
   {
+   "name": "Pork, Belly Unsalted",
+   "v": "CHEF'STORE",
+   "code": "2446776",
+   "unit": "Lb",
+   "cat": "Meat",
+   "lp": 2.39,
+   "lm": "2026-12-14",
+   "h": [
+    {
+     "m": "Dec 26",
+     "p": 2.39,
+     "q": 9.68,
+     "a": 23.14,
+     "fd": "2026-12-14",
+     "ld": "2026-12-14",
+     "ds": [
+      "2026-12-14"
+     ]
+    }
+   ],
+   "k": "Pork, Belly Unsalted"
+  },
+  {
    "name": "Pork, Loin",
    "v": "Sysco",
    "code": "5812393",
@@ -21994,6 +22017,29 @@
     }
    ],
    "k": "Red Bull 8.4oz Can"
+  },
+  {
+   "name": "Rice, White Medium Grain",
+   "v": "CHEF'STORE",
+   "code": "5902406",
+   "unit": "Case",
+   "cat": "Grocery and Dry Goods",
+   "lp": 32.29,
+   "lm": "2026-12-14",
+   "h": [
+    {
+     "m": "Dec 26",
+     "p": 32.29,
+     "q": 1.0,
+     "a": 32.29,
+     "fd": "2026-12-14",
+     "ld": "2026-12-14",
+     "ds": [
+      "2026-12-14"
+     ]
+    }
+   ],
+   "k": "Rice, White Medium Grain"
   },
   {
    "name": "Root Beer 2L Bottle",
