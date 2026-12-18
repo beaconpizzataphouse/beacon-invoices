@@ -1,6 +1,74 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-18",
  "invoices": [
+  {
+   "d": "2026-12-17",
+   "v": "WinCo Foods",
+   "n": "101-82-7841",
+   "t": 151.94,
+   "s": "Photo",
+   "it": 143.65,
+   "tx": 8.6,
+   "cr": -0.31,
+   "lines": [
+    {
+     "item": "Celery",
+     "qty": "12 x EA",
+     "price": 1.68,
+     "total": 20.16,
+     "k": "Celery, Fresh"
+    },
+    {
+     "item": "Lysol Bowl Cleaner",
+     "qty": "1 x EA",
+     "price": 4.97,
+     "total": 4.97,
+     "k": "Lysol Bowl Cleaner"
+    },
+    {
+     "item": "Skippy Peanut Butter",
+     "qty": "1 x EA",
+     "price": 3.78,
+     "total": 3.78,
+     "k": "Skippy Peanut Butter"
+    },
+    {
+     "item": "Cottage Cheese",
+     "qty": "3 x 48 OZ",
+     "price": 5.64,
+     "total": 16.92,
+     "k": "Cheese, Cottage"
+    },
+    {
+     "item": "Oakdell Eggs",
+     "qty": "1 x EA",
+     "price": 2.78,
+     "total": 2.78,
+     "k": "Oakdell Eggs"
+    },
+    {
+     "item": "S/SFT XCRS Salt",
+     "qty": "1 x EA",
+     "price": 5.98,
+     "total": 5.98,
+     "k": "S/SFT XCRS Salt"
+    },
+    {
+     "item": "Roma Tomatoes",
+     "qty": "17.82 x LB",
+     "price": 2.98,
+     "total": 53.1,
+     "k": "Tomatoes, Roma"
+    },
+    {
+     "item": "Sugar",
+     "qty": "2 x 25 LB",
+     "price": 17.98,
+     "total": 35.96,
+     "k": "Sugar, Granulated"
+    }
+   ]
+  },
   {
    "d": "2026-12-14",
    "v": "CHEF'STORE",
