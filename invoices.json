@@ -114,6 +114,46 @@
   },
   {
    "d": "2026-12-17",
+   "v": "Super 1 Foods",
+   "n": "04-512668",
+   "t": 44.91,
+   "s": "Photo",
+   "it": 42.37,
+   "tx": 2.54,
+   "cr": 0,
+   "lines": [
+    {
+     "item": "Tomatoes, On the Vine",
+     "qty": "5.09 x LB",
+     "price": 2.98,
+     "total": 15.17,
+     "k": "Tomatoes, On the Vine"
+    },
+    {
+     "item": "Tomatoes, On the Vine",
+     "qty": "6.37 x LB",
+     "price": 2.98,
+     "total": 18.98,
+     "k": "Tomatoes, On the Vine"
+    },
+    {
+     "item": "Orange, Cara Cara",
+     "qty": "2.34 x LB",
+     "price": 2.28,
+     "total": 5.34,
+     "k": "Orange, Cara Cara"
+    },
+    {
+     "item": "Sugar",
+     "qty": "1 x 4 LB",
+     "price": 2.88,
+     "total": 2.88,
+     "k": "Sugar, Granulated"
+    }
+   ]
+  },
+  {
+   "d": "2026-12-17",
    "v": "WinCo Foods",
    "n": "101-82-7841",
    "t": 151.94,
