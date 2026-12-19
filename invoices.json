@@ -1,6 +1,117 @@
 {
- "generated": "2026-12-18",
+ "generated": "2026-12-19",
  "invoices": [
+  {
+   "d": "2026-12-18",
+   "v": "Sysco",
+   "n": "321552589",
+   "t": 1441.24,
+   "s": "Photo",
+   "it": 1431.24,
+   "tx": 0.0,
+   "dl": 10.0,
+   "cr": 0.0,
+   "lines": [
+    {
+     "item": "Bacon, Crumbled",
+     "qty": "2 x Case/2/5LB",
+     "price": 63.55,
+     "total": 127.1,
+     "k": "Bacon, Topping"
+    },
+    {
+     "item": "Pepperoni",
+     "qty": "5 x Case/1/10LB",
+     "price": 39.12,
+     "total": 195.6,
+     "k": "Pepperoni, Sliced"
+    },
+    {
+     "item": "Sausage",
+     "qty": "5 x Case/2/5LB",
+     "price": 35.47,
+     "total": 177.35,
+     "k": "Sausage, Pizza Topping"
+    },
+    {
+     "item": "Turkey",
+     "qty": "1 x Case (18.31 lb catch wt)",
+     "price": 4.319,
+     "total": 79.08,
+     "k": "Turkey, Breast"
+    },
+    {
+     "item": "Chili, Brisket & Beans",
+     "qty": "3 x Case/4/4 LB",
+     "price": 78.85,
+     "total": 236.55,
+     "k": "Chili, Brisket & Beans"
+    },
+    {
+     "item": "Soup, Clam Chowder",
+     "qty": "2 x Case/4/4 LB",
+     "price": 64.59,
+     "total": 129.18,
+     "k": "Soup, Clam Chowder"
+    },
+    {
+     "item": "Chips, Potato",
+     "qty": "1 x Case/8/24OZ",
+     "price": 42.25,
+     "total": 42.25,
+     "k": "Chips, Potato"
+    },
+    {
+     "item": "Flour",
+     "qty": "20 x Case/1/25LB",
+     "price": 10.07,
+     "total": 201.4,
+     "k": "Flour, High Gluten"
+    },
+    {
+     "item": "Pepperoncini",
+     "qty": "1 x Split Case 4/1 GAL",
+     "price": 55.85,
+     "total": 55.85,
+     "k": "Pepperoncini"
+    },
+    {
+     "item": "Pizza Box, 12\"",
+     "qty": "2 x Case",
+     "price": 25.5,
+     "total": 51.0,
+     "k": "Box Pizza 12 K/K B-Flt 1-7/8"
+    },
+    {
+     "item": "Broccoli",
+     "qty": "1 x 3LB",
+     "price": 10.99,
+     "total": 10.99,
+     "k": "Broccoli, Florets"
+    },
+    {
+     "item": "Mushrooms, Sliced",
+     "qty": "1 x Case/1/10LB",
+     "price": 26.99,
+     "total": 26.99,
+     "k": "Mushrooms, Sliced"
+    },
+    {
+     "item": "Green Bell Peppers",
+     "qty": "1 x Case",
+     "price": 36.95,
+     "total": 36.95,
+     "k": "Peppers, Green"
+    },
+    {
+     "item": "Grape Tomatoes",
+     "qty": "1 x Case/12/1 PT",
+     "price": 60.95,
+     "total": 60.95,
+     "k": "Tomatoes, Grape"
+    }
+   ]
+  },
   {
    "d": "2026-12-17",
    "v": "WinCo Foods",
