@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "invoices": [
   {
    "d": "2026-12-18",
@@ -661,6 +661,117 @@
      "price": 52.89,
      "total": 158.67,
      "k": "Chicken, Breast Strips"
+    }
+   ]
+  },
+  {
+   "d": "2026-12-04",
+   "v": "Sysco",
+   "n": "321541775",
+   "t": 1164.11,
+   "s": "Photo",
+   "it": 1154.11,
+   "tx": 0.0,
+   "dl": 10.0,
+   "cr": 0.0,
+   "lines": [
+    {
+     "item": "Bacon, Crumbled",
+     "qty": "1 x Case/2/5LB",
+     "price": 63.55,
+     "total": 63.55,
+     "k": "Bacon, Topping"
+    },
+    {
+     "item": "Bacon",
+     "qty": "1 x Case/1/15LB",
+     "price": 48.25,
+     "total": 48.25,
+     "k": "Bacon"
+    },
+    {
+     "item": "Chicken, Breast Grilled",
+     "qty": "3 x Case/2/5LB",
+     "price": 57.81,
+     "total": 173.43,
+     "k": "Chicken, Breast Grilled"
+    },
+    {
+     "item": "Chicken, Wings",
+     "qty": "6 x Case/3/5LB",
+     "price": 69.55,
+     "total": 417.3,
+     "k": "Chicken, Wings"
+    },
+    {
+     "item": "Bread, Hoagie Roll",
+     "qty": "1 x Case/12/6EA",
+     "price": 39.69,
+     "total": 39.69,
+     "k": "Bread, Hoagie Roll"
+    },
+    {
+     "item": "Bread, Hoagie Roll",
+     "qty": "1 x Case/6/12CT",
+     "price": 32.89,
+     "total": 32.89,
+     "k": "Bread, Hoagie Roll"
+    },
+    {
+     "item": "Chips, Potato",
+     "qty": "1 x Case/8/24OZ",
+     "price": 42.25,
+     "total": 42.25,
+     "k": "Chips, Potato"
+    },
+    {
+     "item": "Pickles, Dill Spear",
+     "qty": "1 x Case/1/5GAL",
+     "price": 46.66,
+     "total": 46.66,
+     "k": "Pickles, Dill Spear"
+    },
+    {
+     "item": "Pizza Box, 12\"",
+     "qty": "2 x Case",
+     "price": 25.5,
+     "total": 51.0,
+     "k": "Box Pizza 12 K/K B-Flt 1-7/8"
+    },
+    {
+     "item": "Pizza Box, 16\"",
+     "qty": "2 x Case",
+     "price": 36.16,
+     "total": 72.32,
+     "k": "Box Pizza 16 K/K B-Flt Syaz2bk"
+    },
+    {
+     "item": "Pizza Box, 18\"",
+     "qty": "2 x Case",
+     "price": 44.77,
+     "total": 89.54,
+     "k": "Box Pizza 18 K/k 1 7/8 B-flt"
+    },
+    {
+     "item": "Broccoli",
+     "qty": "1 x 3LB",
+     "price": 10.75,
+     "total": 10.75,
+     "k": "Broccoli, Florets"
+    },
+    {
+     "item": "Mushrooms, Sliced",
+     "qty": "1 x Case/1/10LB",
+     "price": 26.99,
+     "total": 26.99,
+     "k": "Mushrooms, Sliced"
+    },
+    {
+     "item": "Green Bell Peppers",
+     "qty": "1 x Case",
+     "price": 39.49,
+     "total": 39.49,
+     "k": "Peppers, Green"
     }
    ]
   },
