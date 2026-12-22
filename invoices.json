@@ -1,6 +1,75 @@
 {
- "generated": "2026-12-20",
+ "generated": "2026-12-22",
  "invoices": [
+  {
+   "d": "2026-12-21",
+   "v": "US Foods",
+   "n": "4862071",
+   "t": 635.48,
+   "s": "Photo",
+   "it": 623.48,
+   "tx": 0.0,
+   "dl": 12.0,
+   "cr": 0.0,
+   "lines": [
+    {
+     "item": "Sauce, Pizza (Full Red)",
+     "qty": "2 x Case/6/#10 CN",
+     "price": 48.82,
+     "total": 97.64,
+     "k": "Sauce, Pizza"
+    },
+    {
+     "item": "Sauce, Pizza (Pizzaiolo)",
+     "qty": "2 x Case/6/#10 CN",
+     "price": 49.67,
+     "total": 99.34,
+     "k": "Sauce, Pizza"
+    },
+    {
+     "item": "Onions, Green",
+     "qty": "1 x EA/2LB",
+     "price": 6.8,
+     "total": 6.8,
+     "k": "Onions, Green"
+    },
+    {
+     "item": "Bacon, Canadian",
+     "qty": "3 x Case/4/2.5LB",
+     "price": 44.5,
+     "total": 133.5,
+     "k": "Bacon, Canadian"
+    },
+    {
+     "item": "Spinach, Baby",
+     "qty": "1 x EA/2.5LB",
+     "price": 6.89,
+     "total": 6.89,
+     "k": "Spinach, Baby"
+    },
+    {
+     "item": "Lettuce, Romaine Hearts",
+     "qty": "1 x EA/6EA",
+     "price": 5.99,
+     "total": 5.99,
+     "k": "Lettuce, Romaine Hearts"
+    },
+    {
+     "item": "Pizza Crust, Cauliflower",
+     "qty": "1 x Case/24/5.2OZ",
+     "price": 61.76,
+     "total": 61.76,
+     "k": "Pizza Crust, Cauliflower"
+    },
+    {
+     "item": "Chicken, Breast Strips",
+     "qty": "4 x Case/10LB",
+     "price": 52.89,
+     "total": 211.56,
+     "k": "Chicken, Breast Strips"
+    }
+   ]
+  },
   {
    "d": "2026-12-18",
    "v": "Sysco",
