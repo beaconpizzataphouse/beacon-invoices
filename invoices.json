@@ -1,6 +1,89 @@
 {
- "generated": "2026-12-22",
+ "generated": "2026-12-23",
  "invoices": [
+  {
+   "d": "2026-12-22",
+   "v": "Sysco",
+   "n": "321555664",
+   "t": 1597.94,
+   "s": "Photo",
+   "it": 1587.94,
+   "tx": 0.0,
+   "dl": 10.0,
+   "cr": 0.0,
+   "lines": [
+    {
+     "item": "Cheese, Mozzarella Provolone Shredded",
+     "qty": "15 x Case/6/5LB",
+     "price": 66.48,
+     "total": 997.2,
+     "k": "Cheese, Mozzarella Provolone Shredded"
+    },
+    {
+     "item": "Bacon, Topping",
+     "qty": "1 x Case/2/5LB",
+     "price": 63.55,
+     "total": 63.55,
+     "k": "Bacon, Topping"
+    },
+    {
+     "item": "Chili, Brisket & Beans",
+     "qty": "1 x Case/4/4LB",
+     "price": 78.85,
+     "total": 78.85,
+     "k": "Chili, Brisket & Beans"
+    },
+    {
+     "item": "Bread, Hoagie Roll",
+     "qty": "1 x Case/12/6CT",
+     "price": 39.69,
+     "total": 39.69,
+     "k": "Bread, Hoagie Roll"
+    },
+    {
+     "item": "Sauce, Alfredo",
+     "qty": "1 x Case/4/5LB",
+     "price": 69.95,
+     "total": 69.95,
+     "k": "Sauce, Alfredo"
+    },
+    {
+     "item": "Box Pizza 12 K/K B-Flt 1-7/8",
+     "qty": "2 x Case/50",
+     "price": 25.5,
+     "total": 51.0,
+     "k": "Box Pizza 12 K/K B-Flt 1-7/8"
+    },
+    {
+     "item": "Box Pizza 18 K/k 1 7/8 B-flt",
+     "qty": "4 x Case/50",
+     "price": 44.77,
+     "total": 179.08,
+     "k": "Box Pizza 18 K/k 1 7/8 B-flt"
+    },
+    {
+     "item": "Lettuce, Romaine",
+     "qty": "1 x Case/12/4CT",
+     "price": 33.65,
+     "total": 33.65,
+     "k": "Lettuce, Romaine"
+    },
+    {
+     "item": "Mushrooms, Sliced",
+     "qty": "2 x Case/1/10LB",
+     "price": 26.99,
+     "total": 53.98,
+     "k": "Mushrooms, Sliced"
+    },
+    {
+     "item": "Onions, Yellow",
+     "qty": "1 x Case/1/50LB",
+     "price": 20.99,
+     "total": 20.99,
+     "k": "Onions, Yellow"
+    }
+   ]
+  },
   {
    "d": "2026-12-21",
    "v": "US Foods",
